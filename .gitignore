@@ -1,0 +1,17 @@
+# Dataset (Kaggle: Data files © Original Authors - do not redistribute)
+dataset_kaggle_solar_panel/
+
+# Local course prompts, notes, and tooling
+andrej-karpathy-skills-main/
+Proyek Besar Individu.docx
+kompul_tugas_ind.txt
+project_plan.txt
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
