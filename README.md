@@ -22,12 +22,16 @@ Built as an individual project for **Komputasi Lunak** (Department of Informatic
 .
 ├── app.py                        # Interactive Streamlit + Plotly dashboard
 ├── .streamlit/config.toml        # Dark telemetry UI theme configuration
+├── docs/
+│   └── Laporan_Proyek_Individu_Jordan_Tenggara_24060124120044.pdf  # Final project report (PDF)
 ├── solar_fuzzy_sugeno_fcm.ipynb  # Full executed notebook (EDA, training, evaluation, plots)
 ├── sugeno_fcm_plant1.npz         # Exported trained model parameters (C = 3, Plant 1)
 ├── requirements.txt              # Python dependencies
 ├── .gitignore
 └── README.md
 ```
+
+> **Full Report:** [Laporan_Proyek_Individu_Jordan_Tenggara_24060124120044.pdf](docs/Laporan_Proyek_Individu_Jordan_Tenggara_24060124120044.pdf)
 
 ---
 
